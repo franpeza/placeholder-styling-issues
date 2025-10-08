@@ -14,11 +14,11 @@ const geistMono = Geist_Mono({
 export default function Home() {
   return (
     <div
-      className={`${geistSans.className} ${geistMono.className} font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20`}
+      className={`${geistSans.className} ${geistMono.className} font-sans grid grid-rows-[20px,1fr,20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20`}
     >
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <input name="issue" className="w-3xl border border-b-blue-500 p-2 placeholder:text-red-500" placeholder="Describe your issue..." />
-        <input name="workaround" className="w-3xl border border-b-blue-500 p-2 placeholder:text-red-500!" placeholder="Describe your issue..." />
+      <main className="flex flex-col gap-[32px] row-start-[2] items-center sm:items-start w-full">
+        <input name="issue" className="w-3/5 border border-b-blue-500 p-2 placeholder:text-red-500" placeholder="Describe your issue..." />
+        <input name="workaround" className="w-3/5 border border-b-blue-500 p-2 placeholder:!text-red-500" placeholder="Describe your issue..." />
       </main>
     </div>
   );
